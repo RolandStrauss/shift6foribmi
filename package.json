@@ -9,7 +9,7 @@
   "version": "0.3.3",
   "publisher": "lakdogan",
   "engines": {
-    "vscode": "^1.85.0"
+    "vscode": "^1.146.0"
   },
   "categories": [
     "Formatters"
@@ -109,9 +109,17 @@
     "test:rules": "npm run compile && node out/scripts/rule-tests.js"
   },
   "devDependencies": {
-    "@types/vscode": "^1.85.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^26.6.11",
+    "@types/pdfkit": "^0.17.7",
+    "@types/vscode": "^1.146.0",
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^3.1.0",
+    "@vscode/vsce": "^4.1.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
     "typescript": "^5.9.3",
-    "vsce": "^2.15.0"
+    "typescript-eslint": "^8.74.0"
   },
   "repository": {
     "type": "git",
