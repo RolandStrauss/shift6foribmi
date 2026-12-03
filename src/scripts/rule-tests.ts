@@ -38,6 +38,13 @@ function assertExcludes(name: string, output: string, forbidden: string): void {
   }
 }
 
+// Assert that formatted output equals the complete expected text.
+function assertEquals(name: string, output: string, expected: string): void {
+  if (output !== expected) {
+    throw new Error(`Case "${name}" expected exact output:\n${expected}\n--- actual:\n${output}`);
+  }
+}
+
 function assertRestoreKeepsDuplicateDeclBlocksStable(): void {
   const sourceLines = [
     '**free',
@@ -104,6 +111,9 @@ for (const testCase of cases) {
     const output = runCase(testCase);
     for (const expected of testCase.mustInclude) {
       assertIncludes(testCase.name, output, expected);
+    }
+    if (testCase.expectedOutput !== undefined) {
+      assertEquals(testCase.name, output, testCase.expectedOutput);
     }
     if (testCase.mustExclude) {
       for (const forbidden of testCase.mustExclude) {

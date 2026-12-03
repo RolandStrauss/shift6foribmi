@@ -5,5 +5,6 @@ export interface Case {
   input: string;
   mustInclude: string[];
   mustExclude?: string[];
+  expectedOutput?: string;
   config?: Shift6ConfigInput;
 }
