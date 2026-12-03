@@ -1,0 +1,19 @@
+{
+  "name": "shift6-test-rpgle-language",
+  "displayName": "Shift6 test RPGLE language",
+  "version": "0.0.0",
+  "publisher": "shift6-test",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "rpgle",
+        "extensions": [
+          ".rpgle"
+        ]
+      }
+    ]
+  }
+}

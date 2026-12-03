@@ -8,6 +8,8 @@
 - `src/format/rules/*` - rule pipeline for line formatting.
 - `src/config/schema.ts` - config defaults and normalization.
 - `src/scripts/rule-tests.ts` - fast rule-level sanity tests.
+- `src/test/suite/*.test.ts` - extension-host tests for the registered formatter.
+- `.vscode-test.mjs`, `test-fixtures/rpgle-language/` - `@vscode/test-cli` config and a stub that contributes the `rpgle` language id.
 - `src/format/preprocess/exec-sql/*` - exec sql formatter and helpers.
 - `docs/exec-sql-scope.md` - exec sql coverage target.
 - `assets/demo.gif` - demo animation used in README.
@@ -19,6 +21,8 @@
 - Install deps once: `npm install`
 - Compile TypeScript: `npm run compile`
 - Run rule tests: `npm run test:rules`
+- Run extension-host tests (headless, downloads VS Code on first run): `npm run test:extension`
+  - Behind a TLS-intercepting proxy, set `NODE_OPTIONS=--use-system-ca` so the download trusts the OS certificate store.
 - Package VSIX (keeps relative GIF links):
   `npx -y vsce@latest package --no-rewrite-relative-links --out shift6foribmi-local.vsix`
 

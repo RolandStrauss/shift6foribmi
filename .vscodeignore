@@ -2,6 +2,7 @@
 .vscode/**
 .vscode-test/**
 out/test/**
+test-fixtures/**
 **/*.map
 node_modules/@types/**
 

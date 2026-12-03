@@ -11,7 +11,14 @@ const testCase: Case = {
     'xmltable(xmlnamespaces(\'http://acme\' as "a"),',
     'columns ID int path \'/a:root/@id\') as X',
     'from xmltable'
-  ]
+  ],
+  expectedOutput: [
+    '**free',
+    '      exec sql',
+    '        select',
+    '          X.ID',
+    '        from xmltable(xmlnamespaces(\'http://acme\' as "a"), \'$d\' passing xmlparse(document :doc) columns ID int path \'/a:root/@id\') as X;'
+  ].join('\n')
 };
 
 export default testCase;

@@ -8,7 +8,7 @@ Each executor must read its plan fully, honor its STOP conditions, and update it
 
 | Plan | Title | Priority | Effort | Depends on | Status |
 | ---- | ----- | -------- | ------ | ---------- | ------ |
-| 001 | Establish exact-output and extension-host regression coverage | P1 | M | — | TODO |
+| 001 | Establish exact-output and extension-host regression coverage | P1 | M | — | DONE |
 | 002 | Fix quote and numeric token classification | P1 | S–M | 001 | TODO |
 | 003 | Replace packaging dependencies and align VS Code typings | P1 | M | 001 | TODO |
 | 004 | Add a unified verification gate and CI workflow | P1 | S | 001, 002, 003 | TODO |

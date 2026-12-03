@@ -29,7 +29,12 @@
 
 ## Rule Tests (fast)
 - Run `npm run test:rules` to validate core formatting cases without launching VS Code.
+- Each case in `src/scripts/rule-tests/cases/` uses `mustInclude`/`mustExclude` for focused checks. Add `expectedOutput` to compare the complete formatted text when token preservation or order matters.
 - Exec SQL coverage is tracked in `docs/exec-sql-scope.md` with matching rule-test cases.
+
+## Extension-Host Tests
+- Run `npm run test:extension`. `@vscode/test-cli` launches a headless VS Code with the extension and runs `src/test/suite/*.test.ts` against the registered formatting provider, including the no-op case for already formatted text.
+- Use the manual smoke tests above for visual and settings checks the automated suites do not cover.
 
 ## Packaging Verification
 - Build: `npm run compile`

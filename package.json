@@ -106,7 +106,10 @@
     "typecheck": "tsc -p ./ --noEmit",
     "watch": "tsc -w -p ./",
     "package": "npm run compile",
-    "test:rules": "npm run compile && node out/scripts/rule-tests.js"
+    "test:rules": "npm run compile && node out/scripts/rule-tests.js",
+    "test:extension": "npm run compile && vscode-test",
+    "test": "vscode-test",
+    "package:optimized": "vsce package"
   },
   "devDependencies": {
     "@types/mocha": "^10.0.10",
